@@ -6,6 +6,13 @@
    "chapter": 1,
    "name": "Agro-Industry Assessment Agent",
    "build": "be5b4c098eea"
+  },
+  {
+   "path": "book-005/ch02",
+   "book": "การประยุกต์ใช้ AI Agent สำหรับการบริหารอุตสาหกรรมเกษตรของประเทศไทย",
+   "chapter": 2,
+   "name": "Agent Architecture Lab",
+   "build": "34771b12c62b"
   }
  ]
 }
