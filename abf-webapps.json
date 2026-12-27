@@ -1,0 +1,11 @@
+{
+ "apps": [
+  {
+   "path": "book-005/ch01",
+   "book": "การประยุกต์ใช้ AI Agent สำหรับการบริหารอุตสาหกรรมเกษตรของประเทศไทย",
+   "chapter": 1,
+   "name": "Agro-Industry Assessment Agent",
+   "build": "4b175e46b06f"
+  }
+ ]
+}
